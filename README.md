@@ -598,6 +598,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [2198-process-restricted-friend-requests](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2198-process-restricted-friend-requests) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -607,6 +608,7 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
+| [2198-process-restricted-friend-requests](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2198-process-restricted-friend-requests) |
 ## Ordered Set
 |  |
 | ------- |
