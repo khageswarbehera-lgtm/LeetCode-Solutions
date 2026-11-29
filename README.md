@@ -77,6 +77,7 @@
 | [3702-maximum-subarray-with-equal-products](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3702-maximum-subarray-with-equal-products) |
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3799-unique-3-digit-even-numbers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3799-unique-3-digit-even-numbers) |
 | [3831-find-x-value-of-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3831-find-x-value-of-array-i) |
 | [3840-find-x-value-of-array-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3840-find-x-value-of-array-ii) |
@@ -215,6 +216,7 @@
 | [2572-append-characters-to-string-to-make-subsequence](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2572-append-characters-to-string-to-make-subsequence) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Sorting
@@ -244,6 +246,7 @@
 | [2833-count-zero-request-servers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2833-count-zero-request-servers) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -275,6 +278,7 @@
 | [2012-process-tasks-using-servers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2012-process-tasks-using-servers) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2418-minimum-sum-of-squared-difference) |
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Design
 |  |
