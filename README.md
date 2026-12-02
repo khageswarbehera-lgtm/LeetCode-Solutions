@@ -49,6 +49,7 @@
 | [1184-car-pooling](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1184-car-pooling) |
 | [1206-corporate-flight-bookings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1206-corporate-flight-bookings) |
 | [1217-relative-sort-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1217-relative-sort-array) |
+| [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [1459-apply-discount-every-n-orders](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1477-product-of-the-last-k-numbers) |
@@ -181,6 +182,7 @@
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1145-number-of-submatrices-that-sum-to-target) |
 | [1188-brace-expansion-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1217-relative-sort-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1217-relative-sort-array) |
+| [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1459-apply-discount-every-n-orders](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
@@ -242,6 +244,7 @@
 | [1184-car-pooling](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1184-car-pooling) |
 | [1188-brace-expansion-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1217-relative-sort-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1217-relative-sort-array) |
+| [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1966-frequency-of-the-most-frequent-element) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2418-minimum-sum-of-squared-difference) |
@@ -369,6 +372,7 @@
 | [1188-brace-expansion-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1208-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
+| [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
@@ -509,6 +513,7 @@
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1188-brace-expansion-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
+| [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Quicksort
@@ -548,6 +553,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3576-find-subtree-sizes-after-changes) |
@@ -617,6 +623,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [2198-process-restricted-friend-requests](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2198-process-restricted-friend-requests) |
 ## Ordered Set
