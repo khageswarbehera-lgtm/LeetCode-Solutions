@@ -325,6 +325,7 @@
 | [2361-calculate-digit-sum-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [3625-stone-removal-game](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -387,6 +388,7 @@
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3576-find-subtree-sizes-after-changes) |
 | [3811-reverse-degree-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -499,6 +501,7 @@
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
 | ------- |
