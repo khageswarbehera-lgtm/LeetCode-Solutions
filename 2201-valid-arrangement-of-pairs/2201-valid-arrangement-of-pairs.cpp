@@ -8,7 +8,6 @@ public:
 
     void dfs(int node) {
 
-        // Visit all outgoing edges
         while (!adj[node].empty()) {
 
             int next = adj[node].back();
@@ -16,7 +15,6 @@ public:
 
             dfs(next);
             
-            // Add edge after DFS finishes
             ans.push_back({node, next});
         }
     }
@@ -25,7 +23,6 @@ public:
         vector<vector<int>>& pairs
     ) {
 
-        // Step 1: Build directed graph
         for (auto& p : pairs) {
 
             int u = p[0];
@@ -37,7 +34,6 @@ public:
             indegree[v]++;
         }
 
-        // Step 2: Find starting node
         int start = pairs[0][0];
 
         for (auto& [node, degree] : outdegree) {
@@ -48,10 +44,8 @@ public:
             }
         }
 
-        // Step 3: Apply Hierholzer's Algorithm
         dfs(start);
 
-        // Step 4: Reverse the result
         reverse(ans.begin(), ans.end());
 
         return ans;
