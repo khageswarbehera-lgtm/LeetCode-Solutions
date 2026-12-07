@@ -216,6 +216,7 @@
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1966-frequency-of-the-most-frequent-element) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -382,6 +383,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1894-merge-strings-alternately](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1894-merge-strings-alternately) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -438,6 +440,7 @@
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1849-maximum-absolute-sum-of-any-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1849-maximum-absolute-sum-of-any-subarray) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
