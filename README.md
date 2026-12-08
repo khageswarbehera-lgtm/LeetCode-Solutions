@@ -66,6 +66,7 @@
 | [2012-process-tasks-using-servers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2012-process-tasks-using-servers) |
 | [2201-valid-arrangement-of-pairs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
+| [2342-minimum-average-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2342-minimum-average-difference) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2706-minimum-score-by-changing-two-elements) |
@@ -152,6 +153,7 @@
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1966-frequency-of-the-most-frequent-element) |
+| [2342-minimum-average-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2342-minimum-average-difference) |
 | [3644-minimum-positive-sum-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3644-minimum-positive-sum-subarray) |
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4075-count-subarrays-with-majority-element-ii) |
 | [4284-smallest-stable-index-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4284-smallest-stable-index-i) |
