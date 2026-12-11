@@ -282,6 +282,7 @@
 | [2572-append-characters-to-string-to-make-subsequence](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2572-append-characters-to-string-to-make-subsequence) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4346-subsequence-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -404,6 +405,7 @@
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4264-first-matching-character-from-both-ends](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4346-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
