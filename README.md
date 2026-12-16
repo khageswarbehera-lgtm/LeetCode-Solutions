@@ -94,6 +94,7 @@
 | [3938-twisted-mirror-path-count](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3938-twisted-mirror-path-count) |
 | [4041-climbing-stairs-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4041-climbing-stairs-ii) |
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4075-count-subarrays-with-majority-element-ii) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4105-smallest-unique-subarray) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
@@ -469,6 +470,7 @@
 | [3831-find-x-value-of-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3831-find-x-value-of-array-i) |
 | [3938-twisted-mirror-path-count](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3938-twisted-mirror-path-count) |
 | [4041-climbing-stairs-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4041-climbing-stairs-ii) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Queue
 |  |
 | ------- |
