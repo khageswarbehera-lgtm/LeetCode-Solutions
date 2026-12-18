@@ -86,6 +86,7 @@
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3799-unique-3-digit-even-numbers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3799-unique-3-digit-even-numbers) |
 | [3831-find-x-value-of-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3831-find-x-value-of-array-i) |
 | [3840-find-x-value-of-array-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3840-find-x-value-of-array-ii) |
@@ -162,6 +163,7 @@
 | [1966-frequency-of-the-most-frequent-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1966-frequency-of-the-most-frequent-element) |
 | [2342-minimum-average-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2342-minimum-average-difference) |
 | [3644-minimum-positive-sum-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3644-minimum-positive-sum-subarray) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4075-count-subarrays-with-majority-element-ii) |
 | [4284-smallest-stable-index-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4285-smallest-stable-index-ii) |
@@ -469,6 +471,7 @@
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3831-find-x-value-of-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3831-find-x-value-of-array-i) |
 | [3938-twisted-mirror-path-count](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3938-twisted-mirror-path-count) |
 | [4041-climbing-stairs-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4041-climbing-stairs-ii) |
@@ -731,4 +734,8 @@
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2393-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
