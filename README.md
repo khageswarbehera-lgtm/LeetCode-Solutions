@@ -209,6 +209,7 @@
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3799-unique-3-digit-even-numbers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3799-unique-3-digit-even-numbers) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4075-count-subarrays-with-majority-element-ii) |
 | [4105-smallest-unique-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4105-smallest-unique-subarray) |
@@ -239,6 +240,7 @@
 | [2706-minimum-score-by-changing-two-elements](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4147-minimum-cost-to-acquire-required-items) |
@@ -271,6 +273,7 @@
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -418,6 +421,7 @@
 | [3576-find-subtree-sizes-after-changes](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3576-find-subtree-sizes-after-changes) |
 | [3811-reverse-degree-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -431,6 +435,7 @@
 | [0383-ransom-note](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
 |  |
