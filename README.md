@@ -510,6 +510,7 @@
 | [0319-bulb-switcher](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0866-rectangle-overlap](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0866-rectangle-overlap) |
 | [1307-ugly-number-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1477-product-of-the-last-k-numbers) |
@@ -559,11 +560,13 @@
 | [0137-single-number-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0137-single-number-ii) |
 | [0389-find-the-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1188-brace-expansion-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
@@ -607,6 +610,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
