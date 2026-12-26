@@ -101,6 +101,7 @@
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4105-smallest-unique-subarray) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4212-toggle-light-bulbs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4256-construct-uniform-parity-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -214,6 +215,7 @@
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4075-count-subarrays-with-majority-element-ii) |
 | [4105-smallest-unique-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4105-smallest-unique-subarray) |
+| [4212-toggle-light-bulbs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -276,6 +278,7 @@
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -354,6 +357,7 @@
 | [3625-stone-removal-game](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4212-toggle-light-bulbs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
