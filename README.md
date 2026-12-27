@@ -358,6 +358,7 @@
 | [3811-reverse-degree-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4212-toggle-light-bulbs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4275-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -432,6 +433,7 @@
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4264-first-matching-character-from-both-ends](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4346-subsequence-after-one-replacement) |
 ## Counting
 |  |
@@ -534,6 +536,7 @@
 | [4248-count-commas-in-range-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4275-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
