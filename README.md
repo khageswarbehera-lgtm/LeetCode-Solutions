@@ -90,6 +90,7 @@
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3799-unique-3-digit-even-numbers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3799-unique-3-digit-even-numbers) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3831-find-x-value-of-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3831-find-x-value-of-array-i) |
 | [3840-find-x-value-of-array-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3840-find-x-value-of-array-ii) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
@@ -494,6 +495,7 @@
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3831-find-x-value-of-array-i](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3831-find-x-value-of-array-i) |
 | [3938-twisted-mirror-path-count](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3938-twisted-mirror-path-count) |
 | [4041-climbing-stairs-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4041-climbing-stairs-ii) |
@@ -570,6 +572,7 @@
 | [0389-find-the-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Breadth-First Search
 |  |
@@ -688,6 +691,7 @@
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [2198-process-restricted-friend-requests](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2198-process-restricted-friend-requests) |
 | [2201-valid-arrangement-of-pairs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2201-valid-arrangement-of-pairs) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -744,6 +748,7 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -772,4 +777,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
