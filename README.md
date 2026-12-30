@@ -66,6 +66,7 @@
 | [2012-process-tasks-using-servers](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2012-process-tasks-using-servers) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2103-find-all-groups-of-farmland) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
@@ -206,6 +207,7 @@
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2340-total-appeal-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2340-total-appeal-of-a-string) |
 | [2388-replace-elements-in-an-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2393-match-substring-after-replacement) |
@@ -419,6 +421,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1954-replace-all-digits-with-characters) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2093-check-if-string-is-a-prefix-of-array) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2243-check-if-all-as-appears-before-all-bs) |
@@ -446,6 +449,7 @@
 | [0383-ransom-note](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
