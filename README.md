@@ -76,6 +76,7 @@
 | [2201-valid-arrangement-of-pairs](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2227-sum-of-subarray-ranges](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2227-sum-of-subarray-ranges) |
+| [2294-minimum-time-to-complete-trips](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2294-minimum-time-to-complete-trips) |
 | [2342-minimum-average-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2342-minimum-average-difference) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2388-replace-elements-in-an-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2388-replace-elements-in-an-array) |
@@ -138,6 +139,7 @@
 | [1675-magnetic-force-between-two-balls](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1675-magnetic-force-between-two-balls) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1966-frequency-of-the-most-frequent-element) |
+| [2294-minimum-time-to-complete-trips](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2294-minimum-time-to-complete-trips) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2418-minimum-sum-of-squared-difference) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [4105-smallest-unique-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/4105-smallest-unique-subarray) |
