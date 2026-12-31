@@ -26,13 +26,11 @@ public:
 
             vector<int> ndp = dp;
 
-            // buy first copy
             for (int b = 0; b + price <= budget; b++) {
                 ndp[b + price] =
                     max(ndp[b + price], dp[b] + gain);
             }
 
-            // extra copies (unbounded)
             for (int b = price; b <= budget; b++) {
                 ndp[b] = max(ndp[b], ndp[b - price] + 1);
             }
