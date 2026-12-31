@@ -50,6 +50,7 @@
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1145-number-of-submatrices-that-sum-to-target) |
 | [1184-car-pooling](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1184-car-pooling) |
+| [1185-find-in-mountain-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1185-find-in-mountain-array) |
 | [1206-corporate-flight-bookings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1206-corporate-flight-bookings) |
 | [1217-relative-sort-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1217-relative-sort-array) |
 | [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
@@ -129,6 +130,7 @@
 | [0907-koko-eating-bananas](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [1046-max-consecutive-ones-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1046-max-consecutive-ones-iii) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1056-capacity-to-ship-packages-within-d-days) |
+| [1185-find-in-mountain-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1185-find-in-mountain-array) |
 | [1307-ugly-number-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1307-ugly-number-iii) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1605-minimum-number-of-days-to-make-m-bouquets) |
@@ -796,4 +798,9 @@
 |  |
 | ------- |
 | [0882-peak-index-in-a-mountain-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0882-peak-index-in-a-mountain-array) |
+| [1185-find-in-mountain-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1185-find-in-mountain-array) |
+## Interactive
+|  |
+| ------- |
+| [1185-find-in-mountain-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1185-find-in-mountain-array) |
 <!---LeetCode Topics End-->
