@@ -58,6 +58,7 @@
 | [0954-maximum-sum-circular-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0954-maximum-sum-circular-subarray) |
 | [0985-bag-of-tokens](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0985-bag-of-tokens) |
 | [1028-interval-list-intersections](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1028-interval-list-intersections) |
+| [1036-rotting-oranges](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1036-rotting-oranges) |
 | [1044-find-common-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1044-find-common-characters) |
 | [1046-max-consecutive-ones-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1046-max-consecutive-ones-iii) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1056-capacity-to-ship-packages-within-d-days) |
@@ -397,6 +398,7 @@
 | [0566-reshape-the-matrix](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0566-reshape-the-matrix) |
 | [0864-image-overlap](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0864-image-overlap) |
 | [0898-transpose-matrix](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0898-transpose-matrix) |
+| [1036-rotting-oranges](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1036-rotting-oranges) |
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1145-number-of-submatrices-that-sum-to-target) |
 | [1396-count-servers-that-communicate](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [1677-matrix-diagonal-sum](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1677-matrix-diagonal-sum) |
@@ -659,6 +661,7 @@
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+| [1036-rotting-oranges](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1036-rotting-oranges) |
 | [1188-brace-expansion-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
