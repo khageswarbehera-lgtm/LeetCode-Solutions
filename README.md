@@ -449,6 +449,7 @@
 | [0389-find-the-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -589,6 +590,7 @@
 | [0013-roman-to-integer](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0319-bulb-switcher](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0668-kth-smallest-number-in-multiplication-table) |
@@ -643,6 +645,7 @@
 | ------- |
 | [0137-single-number-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0137-single-number-ii) |
 | [0389-find-the-difference](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0645-set-mismatch](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
