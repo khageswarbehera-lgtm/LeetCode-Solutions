@@ -229,6 +229,7 @@
 | [0567-permutation-in-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 | [0645-set-mismatch](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0645-set-mismatch) |
+| [0768-partition-labels](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0768-partition-labels) |
 | [0778-reorganize-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0778-reorganize-string) |
 | [0940-fruit-into-baskets](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0940-fruit-into-baskets) |
 | [1044-find-common-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1044-find-common-characters) |
@@ -275,6 +276,7 @@
 | [0678-valid-parenthesis-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0768-partition-labels](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0768-partition-labels) |
 | [0778-reorganize-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0778-reorganize-string) |
 | [0890-lemonade-change](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0890-lemonade-change) |
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
@@ -351,6 +353,7 @@
 | [0658-find-k-closest-elements](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [0768-partition-labels](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0768-partition-labels) |
 | [0874-backspace-string-compare](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0874-backspace-string-compare) |
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
 | [0961-long-pressed-name](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0961-long-pressed-name) |
@@ -465,6 +468,7 @@
 | [0678-valid-parenthesis-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0742-to-lower-case](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0742-to-lower-case) |
+| [0768-partition-labels](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0768-partition-labels) |
 | [0778-reorganize-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0778-reorganize-string) |
 | [0874-backspace-string-compare](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0874-backspace-string-compare) |
 | [0886-score-of-parentheses](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0886-score-of-parentheses) |
