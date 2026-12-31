@@ -133,6 +133,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0658-find-k-closest-elements](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+| [0668-kth-smallest-number-in-multiplication-table](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [0907-koko-eating-bananas](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0907-koko-eating-bananas) |
@@ -549,6 +550,7 @@
 | [0319-bulb-switcher](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0668-kth-smallest-number-in-multiplication-table](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0672-bulb-switcher-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0866-rectangle-overlap](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0866-rectangle-overlap) |
 | [1307-ugly-number-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1307-ugly-number-iii) |
