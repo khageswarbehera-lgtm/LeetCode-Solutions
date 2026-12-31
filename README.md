@@ -56,6 +56,7 @@
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
 | [0940-fruit-into-baskets](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0940-fruit-into-baskets) |
 | [0954-maximum-sum-circular-subarray](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0954-maximum-sum-circular-subarray) |
+| [0985-bag-of-tokens](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0985-bag-of-tokens) |
 | [1028-interval-list-intersections](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1028-interval-list-intersections) |
 | [1044-find-common-characters](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1044-find-common-characters) |
 | [1046-max-consecutive-ones-iii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1046-max-consecutive-ones-iii) |
@@ -277,6 +278,7 @@
 | [0890-lemonade-change](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0890-lemonade-change) |
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [0985-bag-of-tokens](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0985-bag-of-tokens) |
 | [1026-string-without-aaa-or-bbb](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1026-string-without-aaa-or-bbb) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
@@ -316,6 +318,7 @@
 | [0719-find-k-th-smallest-pair-distance](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0778-reorganize-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0778-reorganize-string) |
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
+| [0985-bag-of-tokens](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0985-bag-of-tokens) |
 | [1184-car-pooling](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1184-car-pooling) |
 | [1188-brace-expansion-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1217-relative-sort-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1217-relative-sort-array) |
@@ -350,6 +353,7 @@
 | [0874-backspace-string-compare](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0874-backspace-string-compare) |
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
 | [0961-long-pressed-name](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0961-long-pressed-name) |
+| [0985-bag-of-tokens](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0985-bag-of-tokens) |
 | [1028-interval-list-intersections](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1028-interval-list-intersections) |
 | [1894-merge-strings-alternately](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1894-merge-strings-alternately) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/2093-check-if-string-is-a-prefix-of-array) |
