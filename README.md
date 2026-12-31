@@ -50,6 +50,7 @@
 | [0719-find-k-th-smallest-pair-distance](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0864-image-overlap](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0864-image-overlap) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0882-peak-index-in-a-mountain-array) |
+| [0890-lemonade-change](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0890-lemonade-change) |
 | [0898-transpose-matrix](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0898-transpose-matrix) |
 | [0907-koko-eating-bananas](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
@@ -273,6 +274,7 @@
 | [0680-valid-palindrome-ii](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0778-reorganize-string](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0778-reorganize-string) |
+| [0890-lemonade-change](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0890-lemonade-change) |
 | [0917-boats-to-save-people](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0917-boats-to-save-people) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1026-string-without-aaa-or-bbb](https://github.com/khageswarbehera-lgtm/LeetCode-Solutions/tree/master/1026-string-without-aaa-or-bbb) |
